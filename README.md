@@ -1,7 +1,7 @@
 # 你好！欢迎来到我的主页🎉
 
 ## 关于我
-逆向 | 开发 | 信息安全
+逆向工程 | 信息安全 | 软件开发
 
 
 博客：[https://xxr0ss.github.io/](https://xxr0ss.github.io/)
